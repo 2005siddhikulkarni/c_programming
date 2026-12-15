@@ -4,7 +4,7 @@
 
 int Min(int iNo)
 {
-    static int iDigit = 0;
+    int iDigit = 0;
     static int iMin = 0;
 
     if(iNo != 0)
