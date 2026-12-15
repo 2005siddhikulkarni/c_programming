@@ -4,7 +4,7 @@
 
 int Reverse(int iNo)
 {
-    static int iDigit = 0;
+    int iDigit = 0;
     static int iRev = 0;
 
     if(iNo != 0)
